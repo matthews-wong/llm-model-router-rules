@@ -1,0 +1,10 @@
+{
+  "default_model": "medium",
+  "rules": [
+    {"name": "classify-short", "model": "small", "fallbacks": ["medium"],
+     "any_tags": ["classify"], "max_prompt_tokens": 200},
+    {"name": "structured-extract", "model": "medium", "fallbacks": ["large"],
+     "json_mode": true},
+    {"name": "long-context", "model": "large", "min_prompt_tokens": 2000}
+  ]
+}

@@ -1,0 +1,110 @@
+[
+ {
+  "id": "cls-1",
+  "prompt_chars": 250,
+  "tags": [
+   "classify"
+  ],
+  "json_mode": false
+ },
+ {
+  "id": "cls-2",
+  "prompt_chars": 300,
+  "tags": [
+   "classify"
+  ],
+  "json_mode": false
+ },
+ {
+  "id": "cls-3",
+  "prompt_chars": 350,
+  "tags": [
+   "classify"
+  ],
+  "json_mode": false
+ },
+ {
+  "id": "cls-4",
+  "prompt_chars": 400,
+  "tags": [
+   "classify"
+  ],
+  "json_mode": false
+ },
+ {
+  "id": "cls-5",
+  "prompt_chars": 450,
+  "tags": [
+   "classify"
+  ],
+  "json_mode": false
+ },
+ {
+  "id": "cls-6",
+  "prompt_chars": 500,
+  "tags": [
+   "classify"
+  ],
+  "json_mode": false
+ },
+ {
+  "id": "cls-long",
+  "prompt_chars": 5000,
+  "tags": [
+   "classify"
+  ],
+  "json_mode": false
+ },
+ {
+  "id": "ext-1",
+  "prompt_chars": 1200,
+  "tags": [
+   "extract"
+  ],
+  "json_mode": true
+ },
+ {
+  "id": "ext-2",
+  "prompt_chars": 1200,
+  "tags": [
+   "extract"
+  ],
+  "json_mode": true
+ },
+ {
+  "id": "ext-3",
+  "prompt_chars": 1200,
+  "tags": [
+   "extract"
+  ],
+  "json_mode": true
+ },
+ {
+  "id": "doc-1",
+  "prompt_chars": 12000,
+  "tags": [],
+  "json_mode": false
+ },
+ {
+  "id": "doc-2",
+  "prompt_chars": 9000,
+  "tags": [
+   "summarize"
+  ],
+  "json_mode": false
+ },
+ {
+  "id": "chat-1",
+  "prompt_chars": 300,
+  "tags": [],
+  "json_mode": false
+ },
+ {
+  "id": "chat-2",
+  "prompt_chars": 800,
+  "tags": [
+   "chat"
+  ],
+  "json_mode": false
+ }
+]
